@@ -1,0 +1,15 @@
+:root{--ivory:#EAE4D4;--ink:#091315;--teal:#4A9DAE}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--ivory);color:var(--ink);font-family:"Geist","Inter",system-ui,sans-serif;line-height:1.5}
+.mono{font-family:"Geist Mono","JetBrains Mono",ui-monospace,monospace;font-size:.85rem}
+.wrap{max-width:1040px;margin:0 auto;padding:12vh 24px 64px}
+.tag{opacity:.6;margin-bottom:24px}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;font-weight:700;letter-spacing:-.02em;max-width:18ch}
+.accent{color:var(--teal)}
+.lead{font-size:1.2rem;max-width:52ch;margin:24px 0 56px;opacity:.85}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--ink);color:var(--ivory);padding:28px;border-radius:12px}
+.card h2{font-size:1.15rem;margin:12px 0 8px;font-weight:500}
+.card p{opacity:.75;font-size:.95rem}
+.card .mono{opacity:.5}
+.status{margin-top:56px;opacity:.6}
